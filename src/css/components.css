@@ -1762,6 +1762,14 @@ html:not(.dark) .icon-moon {
   .portfolio-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .portfolio-grid > .portfolio-cta-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .portfolio-grid > .portfolio-cta-card:last-child:nth-child(odd) .portfolio-visual {
+    height: 200px;
+  }
 }
 
 .portfolio-card {
